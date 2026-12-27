@@ -12,9 +12,35 @@ Start with a goal like preparing for a Python interview and a date you want to b
 
 ## Python practice
 
-I write short solutions with line-by-line explanations and tests. Each exercise includes a question you can try before opening the answer.
+**23 problems solved · 18 public solutions**
 
-| Exercise | What to look for |
+I practice Python by solving interview problems and testing edge cases. Try answering a question, then open the exercise to see the code, explanation and tests.
+
+| Exercise | Think it through |
 | --- | --- |
-| [Leap year](https://github.com/ayogitha10-sys/python-01-leap-year) | Why do 1900 and 2000 give different results even though both divide evenly by 4? |
-| [FizzBuzz](https://github.com/ayogitha10-sys/python-02-fizz-buzz) | How does the order of the conditions change the result for 15? |
+| [01 · Leap year](https://github.com/ayogitha10-sys/python-01-leap-year) | Why is 2000 a leap year while 1900 is not? |
+| [02 · FizzBuzz](https://github.com/ayogitha10-sys/python-02-fizz-buzz) | Why check multiples of 15 first? |
+| [03 · Greatest of three](https://github.com/ayogitha10-sys/python-03-greatest-of-three) | Which is greatest among -8, -3 and -5? |
+| [04 · Factorial](https://github.com/ayogitha10-sys/python-04-factorial) | Why start the product at 1? |
+| [05 · Inverted star triangle](https://github.com/ayogitha10-sys/python-05-inverted-star-triangle) | How does a step of -1 shorten each row? |
+| [06 · Second largest](https://github.com/ayogitha10-sys/python-06-second-largest) | What if the largest value appears twice? |
+| [07 · Remove sorted duplicates](https://github.com/ayogitha10-sys/python-07-sorted-array-duplicates) | Why is comparing neighbors enough in a sorted list? |
+| [08 · Recursive digit sum](https://github.com/ayogitha10-sys/python-08-recursive-digit-sum) | What do 10, 11 and 12 add to the digit sum? |
+| [09 · Fibonacci series](https://github.com/ayogitha10-sys/python-09-fibonacci-series) | How do two numbers generate the next term? |
+| [13 · Division exceptions](https://github.com/ayogitha10-sys/python-13-division-exceptions) | How do you handle zero divisors and invalid text separately? |
+| [14 · Overlapping substrings](https://github.com/ayogitha10-sys/python-14-overlapping-substrings) | Why does ana occur twice in banana? |
+| [15 · Unique characters](https://github.com/ayogitha10-sys/python-15-unique-characters) | How do you keep the original order of the letters? |
+| [18 · Palindrome](https://github.com/ayogitha10-sys/python-18-palindrome) | Does Level read the same backward if case matters? |
+| [19 · Anagrams](https://github.com/ayogitha10-sys/python-19-anagrams) | Why do aab and abb differ after sorting? |
+| [20 · Longest string](https://github.com/ayogitha10-sys/python-20-longest-string) | Which word wins a tie? |
+| [23 · Safe list access](https://github.com/ayogitha10-sys/python-23-exception-handling) | What if an index is out of range? |
+| [24 · Pairs with a target sum](https://github.com/ayogitha10-sys/python-24-pairs-with-a-target-sum) | How do repeated numbers affect the pair count? |
+| [25 · Set operations](https://github.com/ayogitha10-sys/python-25-set-operations) | What changes when you reverse a set difference? |
+
+**Also solved locally**
+
+- 26 · Swap two numbers
+- 27 · Celsius to Fahrenheit
+- 28 · First unique character
+- 29 · Vowels and consonants
+- 30 · Zero converter
