@@ -24,6 +24,17 @@ Select **Food** in the March demo to see three purchases totalling ₹4,090. The
 - **Analysis and testing** — Pandas groups transactions by category, Streamlit displays the results and four unit tests check amounts, saved records and monthly totals.
 - **Browser demo** — HTML, CSS and JavaScript support editable budgets, transaction filters and CSV exports without a sign-in.
 
+### 02 · Classroom — Student Record Management System
+
+[**Code and setup**](https://github.com/ayogitha10-sys/student-records-python) · [Python walkthrough](https://github.com/ayogitha10-sys/student-records-python/blob/main/LESSON.md)
+
+[![Classroom student register with fictional records](https://raw.githubusercontent.com/ayogitha10-sys/student-records-python/main/dashboard.png)](https://github.com/ayogitha10-sys/student-records-python)
+
+A student can average 67 and still need help in one subject. This Python dashboard separates the overall average from the minimum mark in each subject.
+
+- **SQLite** stores records with unique roll numbers. **Pandas** computes individual and class summaries. **Streamlit** supports search, edits and filtered CSV exports.
+- Six tests cover validation, duplicate records, pass thresholds, deletion, persistence and dashboard interactions.
+
 ## Python practice
 
 **23 problems solved · 23 public solutions**
