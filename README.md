@@ -1,6 +1,6 @@
 # Hi, I'm Yogitha
 
-I build tools that help people decide what to study next and practice what they've learned.
+I build web apps for learning and everyday decisions, from planning interview practice to tracking a monthly budget.
 
 ## Featured project · LearnMate AI
 
@@ -9,6 +9,20 @@ I build tools that help people decide what to study next and practice what they'
 Start with a goal like preparing for a Python interview and a date you want to be ready by. LearnMate turns that goal into a daily study plan. You can work through lessons, test yourself with quizzes and flashcards, and track your progress.
 
 **Built with** JavaScript, HTML, CSS and Supabase · Deployed on Vercel
+
+## Projects | Basic to Advanced
+
+### 01 · Pocket Ledger — Smart Expense Tracker
+
+[**Open the dashboard**](https://ayogitha10-sys.github.io/pocket-ledger/) · [Explore the code](https://github.com/ayogitha10-sys/pocket-ledger)
+
+[![Pocket Ledger monthly budget and spending by category](https://raw.githubusercontent.com/ayogitha10-sys/pocket-ledger/main/preview.png)](https://ayogitha10-sys.github.io/pocket-ledger/)
+
+Select **Food** in the March demo to see three purchases totalling ₹4,090. The budget still accounts for all nine purchases worth ₹13,098.
+
+- **Python fundamentals** — Four functions handle input validation, CSV storage, loading and monthly reports. The code uses lists, loops, conditions, exceptions and integer paise for currency.
+- **Analysis and testing** — Pandas groups transactions by category, Streamlit displays the results and four unit tests check amounts, saved records and monthly totals.
+- **Browser demo** — HTML, CSS and JavaScript support editable budgets, transaction filters and CSV exports without a sign-in.
 
 ## Python practice
 
