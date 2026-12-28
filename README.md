@@ -12,7 +12,7 @@ Start with a goal like preparing for a Python interview and a date you want to b
 
 ## Python practice
 
-**23 problems solved · 18 public solutions**
+**23 problems solved · 23 public solutions**
 
 I practice Python by solving interview problems and testing edge cases. Try answering a question, then open the exercise to see the code, explanation and tests.
 
@@ -36,11 +36,8 @@ I practice Python by solving interview problems and testing edge cases. Try answ
 | [23 · Safe list access](https://github.com/ayogitha10-sys/python-23-exception-handling) | What if an index is out of range? |
 | [24 · Pairs with a target sum](https://github.com/ayogitha10-sys/python-24-pairs-with-a-target-sum) | How do repeated numbers affect the pair count? |
 | [25 · Set operations](https://github.com/ayogitha10-sys/python-25-set-operations) | What changes when you reverse a set difference? |
-
-**Also solved locally**
-
-- 26 · Swap two numbers
-- 27 · Celsius to Fahrenheit
-- 28 · First unique character
-- 29 · Vowels and consonants
-- 30 · Zero converter
+| [26 · Swap two numbers](https://github.com/ayogitha10-sys/python-26-swap-two-numbers) | How does Python swap two values without a temporary variable? |
+| [27 · Celsius to Fahrenheit](https://github.com/ayogitha10-sys/python-27-celsius-to-fahrenheit) | At which temperature do both scales agree? |
+| [28 · First unique character](https://github.com/ayogitha10-sys/python-28-first-unique-character) | Which letter in swiss appears just once and comes first? |
+| [29 · Vowels and consonants](https://github.com/ayogitha10-sys/python-29-vowels-and-consonants) | How do you skip spaces and punctuation? |
+| [30 · Zero converter](https://github.com/ayogitha10-sys/python-30-zero-converter) | How can both positive and negative numbers reach zero? |
