@@ -37,7 +37,7 @@ A student can average 67 and still need help in one subject. This Python dashboa
 
 ## Python practice
 
-**23 problems solved · 23 public solutions**
+**25 problems solved · 25 public solutions**
 
 I practice Python by solving interview problems and testing edge cases. Try answering a question, then open the exercise to see the code, explanation and tests.
 
@@ -66,3 +66,5 @@ I practice Python by solving interview problems and testing edge cases. Try answ
 | [28 · First unique character](https://github.com/ayogitha10-sys/python-28-first-unique-character) | Which letter in swiss appears just once and comes first? |
 | [29 · Vowels and consonants](https://github.com/ayogitha10-sys/python-29-vowels-and-consonants) | How do you skip spaces and punctuation? |
 | [30 · Zero converter](https://github.com/ayogitha10-sys/python-30-zero-converter) | How can both positive and negative numbers reach zero? |
+| [31 · Common elements between two lists](https://github.com/ayogitha10-sys/python-31-common-elements) | How do you keep the first match and skip later copies? |
+| [32 · Prime numbers from 1 to N](https://github.com/ayogitha10-sys/python-32-prime-numbers) | Why does finding one divisor let us stop the inner loop? |
