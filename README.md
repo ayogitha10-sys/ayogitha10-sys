@@ -2,38 +2,13 @@
 
 I build web apps for learning and everyday decisions, from planning interview practice to tracking a monthly budget.
 
-## Featured project · LearnMate AI
-
-[**Try LearnMate AI**](https://learnmate-ai-rose.vercel.app/) · [View the source code](https://github.com/ayogitha10-sys/learnmate-ai)
-
-Start with a goal like preparing for a Python interview and a date you want to be ready by. LearnMate turns that goal into a daily study plan. You can work through lessons, test yourself with quizzes and flashcards, and track your progress.
-
-**Built with** JavaScript, HTML, CSS and Supabase · Deployed on Vercel
-
 ## Projects | Basic to Advanced
 
-### 01 · Pocket Ledger — Smart Expense Tracker
-
-[**Open the dashboard**](https://ayogitha10-sys.github.io/pocket-ledger/) · [Explore the code](https://github.com/ayogitha10-sys/pocket-ledger)
-
-[![Pocket Ledger monthly budget and spending by category](https://raw.githubusercontent.com/ayogitha10-sys/pocket-ledger/main/preview.png)](https://ayogitha10-sys.github.io/pocket-ledger/)
-
-Select **Food** in the March demo to see three purchases totalling ₹4,090. The budget still accounts for all nine purchases worth ₹13,098.
-
-- **Python fundamentals** — Four functions handle input validation, CSV storage, loading and monthly reports. The code uses lists, loops, conditions, exceptions and integer paise for currency.
-- **Analysis and testing** — Pandas groups transactions by category, Streamlit displays the results and four unit tests check amounts, saved records and monthly totals.
-- **Browser demo** — HTML, CSS and JavaScript support editable budgets, transaction filters and CSV exports without a sign-in.
-
-### 02 · Classroom — Student Record Management System
-
-[**Open Classroom**](https://ayogitha10-sys.github.io/student-records-python/) · [Code and setup](https://github.com/ayogitha10-sys/student-records-python) · [Python walkthrough](https://github.com/ayogitha10-sys/student-records-python/blob/main/LESSON.md)
-
-[![Classroom student register with fictional records](https://raw.githubusercontent.com/ayogitha10-sys/student-records-python/main/dashboard.png)](https://github.com/ayogitha10-sys/student-records-python)
-
-A student can average 67 and still need help in one subject. This Python dashboard separates the overall average from the minimum mark in each subject.
-
-- **SQLite** stores records with unique roll numbers. **Pandas** computes individual and class summaries. **Streamlit** supports search, edits and filtered CSV exports.
-- Six tests cover validation, duplicate records, pass thresholds, deletion, persistence and dashboard interactions.
+| Project title | GitHub repo | Description | Difficulty |
+| --- | --- | --- | --- |
+| [Pocket Ledger](https://ayogitha10-sys.github.io/pocket-ledger/) | [View code](https://github.com/ayogitha10-sys/pocket-ledger) | Tracks expenses and compares spending with a monthly budget. | Minor |
+| [Classroom](https://ayogitha10-sys.github.io/student-records-python/) | [View code](https://github.com/ayogitha10-sys/student-records-python) | Manages student records and highlights subjects needing review. | Minor |
+| [LearnMate AI](https://learnmate-ai-rose.vercel.app/) | [View code](https://github.com/ayogitha10-sys/learnmate-ai) | Turns learning goals into study plans, quizzes and flashcards. | Major |
 
 ## Python practice
 
