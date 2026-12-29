@@ -26,7 +26,7 @@ Select **Food** in the March demo to see three purchases totalling ₹4,090. The
 
 ### 02 · Classroom — Student Record Management System
 
-[**Code and setup**](https://github.com/ayogitha10-sys/student-records-python) · [Python walkthrough](https://github.com/ayogitha10-sys/student-records-python/blob/main/LESSON.md)
+[**Open Classroom**](https://ayogitha10-sys.github.io/student-records-python/) · [Code and setup](https://github.com/ayogitha10-sys/student-records-python) · [Python walkthrough](https://github.com/ayogitha10-sys/student-records-python/blob/main/LESSON.md)
 
 [![Classroom student register with fictional records](https://raw.githubusercontent.com/ayogitha10-sys/student-records-python/main/dashboard.png)](https://github.com/ayogitha10-sys/student-records-python)
 
