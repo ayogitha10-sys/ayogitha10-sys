@@ -8,7 +8,7 @@ I build web apps for learning and everyday decisions, from planning interview pr
 | --- | --- | --- | --- |
 | [Pocket Ledger](https://ayogitha10-sys.github.io/pocket-ledger/) | [View code](https://github.com/ayogitha10-sys/pocket-ledger) | Tracks expenses and compares spending with a monthly budget. | Minor |
 | [Classroom](https://ayogitha10-sys.github.io/student-records-python/) | [View code](https://github.com/ayogitha10-sys/student-records-python) | Manages student records and highlights subjects needing review. | Minor |
-| [SkillMatch](https://ayogitha10-sys.github.io/resume-keyword-analyzer/) | [View code](https://github.com/ayogitha10-sys/resume-keyword-analyzer) | Compares résumé skills with job requirements and shows matching lines. | Minor |
+| [SkillMatch](https://ayogitha10-sys.github.io/resume-keyword-analyzer/) | [View code](https://github.com/ayogitha10-sys/resume-keyword-analyzer) | Reviews uploaded résumés for job keywords and estimates ATS readiness. | Minor |
 | [LearnMate AI](https://learnmate-ai-rose.vercel.app/) | [View code](https://github.com/ayogitha10-sys/learnmate-ai) | Turns learning goals into study plans, quizzes and flashcards. | Major |
 
 ## Python practice
