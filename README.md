@@ -14,7 +14,7 @@ I build web apps for learning and everyday decisions, from planning interview pr
 
 ## Python practice
 
-**27 problems solved · 27 public solutions**
+**30 problems solved · 30 public solutions**
 
 I practice Python by solving interview problems and testing edge cases. Try answering a question, then open the exercise to see the code, explanation and tests.
 
@@ -47,3 +47,6 @@ I practice Python by solving interview problems and testing edge cases. Try answ
 | [32 · Prime numbers from 1 to N](https://github.com/ayogitha10-sys/python-32-prime-numbers) | Why does finding one divisor let us stop the inner loop? |
 | [33 · Frequency of each element](https://github.com/ayogitha10-sys/python-33-element-frequencies) | How do you count the first appearance of a new item? |
 | [35 · Check a polynomial with input()](https://github.com/ayogitha10-sys/python-35-polynomial-input) | What does x ** 2 + 1 give when x is 3? |
+| [36 · Greatest common divisor](https://github.com/ayogitha10-sys/python-36-greatest-common-divisor) | What is the GCD of 7 and 13? |
+| [37 · Move zeros to the end](https://github.com/ayogitha10-sys/python-37-move-zeros) | Why would sorting fail for [3, 0, 1]? |
+| [38 · Functions with return values](https://github.com/ayogitha10-sys/python-38-function-return-values) | What does double(double(3)) return? |
